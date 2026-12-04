@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff1f5">
+<title>A little note for Stephie ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+:root{--pink:#f3a9bd;--deep:#a84f70;--ink:#553d49;--muted:#927987;--cream:#fffaf8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 12% 8%,#ffe0eb 0,transparent 32%),radial-gradient(ellipse at 90% 22%,#eee4ff 0,transparent 30%),linear-gradient(145deg,#fff8f6,#fff0f5 55%,#f8f2ff);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.24;background-image:radial-gradient(#d98ca8 .7px,transparent .7px);background-size:19px 19px}
+.wrap{width:min(920px,calc(100% - 34px));margin:auto;position:relative;z-index:1}
+nav{display:flex;justify-content:space-between;align-items:center;padding:25px 0;color:#a46b80;font-size:13px;letter-spacing:.08em}
+.logo{font-family:'Playfair Display',serif;font-size:19px;color:var(--deep);letter-spacing:0}
+.pill{border:1px solid #f1cbd8;background:#ffffff90;border-radius:99px;padding:9px 14px}
+.hero{min-height:76vh;display:grid;place-items:center;text-align:center;padding:44px 0 65px}
+.hero-inner{max-width:680px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #f1cbd8;background:#ffffffa8;padding:9px 15px;border-radius:99px;color:#a96b82;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+h1{font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(48px,8vw,82px);line-height:1.04;letter-spacing:-.045em;margin:25px 0 18px}
+h1 em{color:#c66f91;font-weight:500}
+.sub{font-size:16px;line-height:1.8;color:var(--muted);max-width:510px;margin:0 auto}
+.heart-mark{font-size:42px;display:block;margin:25px auto 20px;filter:drop-shadow(0 8px 12px #d98ca855);animation:beat 1.8s infinite}
+@keyframes beat{0%,100%{transform:scale(1)}12%{transform:scale(1.13)}24%{transform:scale(1)}}
+.btn{border:0;border-radius:99px;padding:15px 23px;background:linear-gradient(120deg,#d982a2,#bd6d91);color:white;font:600 14px 'DM Sans';box-shadow:0 10px 24px #c9799840;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px #c9799855}
+.btn.secondary{background:#fff;color:#a65d7d;border:1px solid #efc6d5;box-shadow:none}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:29px}
+section{padding:35px 0 70px}
+.section-head{text-align:center;margin-bottom:26px}
+.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.16em;color:#bd7c96}
+h2{font:500 clamp(30px,5vw,43px) 'Playfair Display',serif;margin:10px 0;color:#674657}
+.card{background:#ffffffb8;border:1px solid #f1d8e1;border-radius:25px;padding:clamp(23px,5vw,42px);box-shadow:0 18px 55px #9b607013;backdrop-filter:blur(12px)}
+.letter{max-width:690px;margin:auto;position:relative}
+.letter:before{content:"✿";position:absolute;right:24px;top:17px;color:#e5a6bb;font-size:24px}
+.letter p{font-size:15px;line-height:1.95;color:#755d69;margin:0 0 16px}
+.letter .opening{font:italic 23px 'Playfair Display',serif;color:#a95f7d}
+.signature{font:italic 24px 'Playfair Display',serif;color:#b66d8a;margin-top:22px}
+.note{max-width:690px;margin:24px auto 0;text-align:center;color:#9a7d8a;font-size:12px;line-height:1.7}
+.little-things{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tile{background:#ffffffa8;border:1px solid #f1d8e1;border-radius:20px;padding:23px 18px;text-align:center}
+.tile .emoji{font-size:27px}.tile h3{font:500 20px 'Playfair Display',serif;margin:12px 0 7px}.tile p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
+.final{max-width:690px;margin:auto;text-align:center;padding:42px 25px}
+.final .big{font-size:35px}.final p{color:var(--muted);line-height:1.8;font-size:15px}
+footer{text-align:center;padding:25px 0 45px;color:#b18c9b;font-size:12px}
+#surprise{display:none;margin:22px auto 0;max-width:480px;padding:19px;border-radius:18px;background:#fff4f7;border:1px dashed #e8b5c7;color:#946078;line-height:1.7;font-size:14px}
+#surprise.show{display:block;animation:pop .4s ease}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.float{position:fixed;bottom:-30px;z-index:0;pointer-events:none;animation:rise linear forwards;opacity:.6}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@media(max-width:650px){.little-things{grid-template-columns:1fr}.hero{min-height:70vh;padding-top:25px}.card{border-radius:20px}.sub{font-size:15px}nav{padding-top:18px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><div class="logo">a little something ♡</div><div class="pill">made with care</div></nav>
+<main>
+<div class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">♡ a small note from me to you</div>
+    <h1>Hey, <em>Stephie.</em><br>This is for you.</h1>
+    <p class="sub">I wanted to do something a little different instead of just sending another message. So… I made you a tiny corner of the internet. I hope it makes you smile.</p>
+    <span class="heart-mark">💗</span>
+    <div class="actions"><button class="btn" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Read my little note ↓</button></div>
+  </div>
+</div>
+
+<section id="letter">
+  <div class="section-head"><div class="kicker">the important part</div><h2>First, I owe you an apology.</h2></div>
+  <article class="card letter">
+    <p class="opening">Hey, Stephie,</p>
+    <p>I’ve been thinking about yesterday, and I wanted to say this properly: I’m sorry for the joke I made. I know it upset you, and even if I didn’t mean for it to come across that way, I understand that it still hurt your feelings.</p>
+    <p>I should have thought a little more before saying it. I never want you to feel like your feelings are something I would laugh off or take lightly. You matter to me, and so does the way I make you feel.</p>
+    <p>I’m not making this to pressure you into forgiving me or to pretend one cute website fixes everything. I just wanted you to know that I care, that I’m genuinely sorry, and that I’ll try to be more thoughtful with my words.</p>
+    <p>Take whatever time you need. I’d rather understand how you feel and make things right than rush you into being okay.</p>
+    <div class="signature">I'm sorry. Truly. ♡</div>
+  </article>
+  <p class="note">A little reminder: you don't have to reply right away. I just wanted you to know.</p>
+</section>
+
+<section>
+  <div class="section-head"><div class="kicker">just because</div><h2>Three little reminders</h2></div>
+  <div class="little-things">
+    <div class="tile"><div class="emoji">🌷</div><h3>You matter</h3><p>Your feelings deserve to be heard, even when I don't get things right the first time.</p></div>
+    <div class="tile"><div class="emoji">🧸</div><h3>You're appreciated</h3><p>I'm grateful for the laughs, the conversations, and all the little moments we share.</p></div>
+    <div class="tile"><div class="emoji">✨</div><h3>I'll do better</h3><p>Not just say the right words today, but be more considerate from here on.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="card final">
+    <div class="big">🐻‍❄️💌</div>
+    <div class="kicker" style="margin-top:16px">one last thing</div>
+    <h2>Can I make you smile again?</h2>
+    <p>No pressure, no expectations. Just a little reminder that someone is thinking about you and hopes your day gets softer.</p>
+    <button class="btn" onclick="reveal()">Open your tiny surprise ♡</button>
+    <div id="surprise">Sending you the biggest, gentlest hug. You deserve kindness, patience, and all the little things that make you happy. <span style="font-size:18px">🫂💗</span></div>
+  </div>
+</section>
+</main>
+<footer>made with a little extra thought & a lot of care ♡</footer>
+</div>
+<script>
+function reveal(){document.getElementById('surprise').classList.add('show');}
+const symbols=['♡','✧','♥','✿'];
+function floatHeart(){const el=document.createElement('span');el.className='float';el.textContent=symbols[Math.floor(Math.random()*symbols.length)];el.style.left=Math.random()*100+'vw';el.style.fontSize=(12+Math.random()*17)+'px';el.style.color=['#d98ca8','#c9a4d8','#e7a5b8'][Math.floor(Math.random()*3)];el.style.animationDuration=(7+Math.random()*7)+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),14500)}
+setInterval(floatHeart,1100);
+</script>
+</body>
+</html>
